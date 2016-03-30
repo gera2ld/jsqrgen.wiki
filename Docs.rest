@@ -1,6 +1,3 @@
-JS QRGen
-########
-
 |Bower| |NPM| |Downloads|
 
 .. |Bower| image:: https://img.shields.io/bower/v/jsqrgen.svg
