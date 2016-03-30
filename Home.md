@@ -4,4 +4,5 @@ Welcome to the jsqrgen wiki!
 ![NPM](https://img.shields.io/npm/v/jsqrgen.svg)
 ![Downloads](https://img.shields.io/npm/dt/jsqrgen.svg)
 
-[Document](Docs)
+* [Document](Docs)
+* [中文文档](https://gerald.top/code/qrgen)
