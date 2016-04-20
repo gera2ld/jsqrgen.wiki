@@ -6,32 +6,42 @@ Based on `Kazuhiko Arase's QRCode <http://www.d-project.com/>`__ .
 
 The only requirement is that the browser works with a `canvas`, which is supported by most modern browsers.
 
+Installation
+------------
+
+.. code-block:: sh
+
+   # Via NPM
+   $ npm install jsqrgen
+
+   # Via bower
+   $ bower install jsqrgen
+
 Usage
 -----
-- Installation:
-
-  .. code-block:: sh
-
-     # Via NPM
-     $ npm install jsqrgen
-
-     # Via bower
-     $ bower install jsqrgen
-
-You may also download `dist/qrgen.min.js` manually.
-
-Here is a simple example:
 
 .. code-block:: html
 
-    <script src="qrgen.min.js"></script>
+    <!-- HTML -->
     <div id="qrcode"></div>
-    <script>
-    var canvas = qrgen.canvas({
+
+.. code-block:: javascript
+
+    // JavaScript
+    // There are several ways to load qrgen
+
+    // 1. Via ES6
+    import qrgen from 'jsqrgen';
+
+    // 2. Via Global
+    // HTML: <script src="qrgen.js"></script>
+    // You will get a global variable `qrgen`
+
+    // Generate QRCode
+    const canvas = qrgen.canvas({
       data: location.href
     });
     document.getElementById('qrcode').appendChild(canvas);
-    </script>
 
 Check `demo <demo>`__ folder for more advanced examples.
 
