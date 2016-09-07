@@ -86,11 +86,11 @@ methods below:
 
   This is a function to build a QRCode and render it to a canvas.
 
-  *options* is an object with attributes below (all attributes are optional):
+  *options* is an object with optional properties below:
 
   .. list-table::
 
-     * - Attribute
+     * - Property
        - Type
        - Default
        - Description
@@ -147,15 +147,19 @@ methods below:
      * - `effect`
        - Object
        - {}
-       - The object may have two attributes: `key` and `value`.
+       -
 
          - `effect.key = 'round'`
 
-           `effect.value` is a ratio between 0 and 0.5, making cells round with a border-radius of `value` * `cellSize`.
+           `effect.value` is a ratio between 0 and 1.
 
          - `effect.key = 'liquid'`
 
-           `effect.value` is a ratio between 0 and 0.5.
+           `effect.value` is a ratio between 0 and 1.
+
+         - `effect.key = 'image'`
+
+           `effect.value` is a ratio between 0 and 1. `options.background` will be shown as the background image.
      * - `reuseCanvas`
        - Canvas
        - None
