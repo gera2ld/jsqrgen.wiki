@@ -1,5 +1,9 @@
 .. default-role:: code
 
+**Deprecated** in favor of qrcanvas_
+
+.. _qrcanvas: https://gera2ld.github.io/qrcanvas/
+
 .. image:: https://img.shields.io/bower/v/jsqrgen.svg
    :alt: bower
 
@@ -10,10 +14,8 @@
    :alt: Downloads
 
 - Demo_
-- 中文文档_
 
 .. _Demo: https://gera2ld.github.io/jsqrgen/
-.. _中文文档: https://gerald.top/code/qrgen
 
 This is a QRCode generator written in pure javascript.
 
